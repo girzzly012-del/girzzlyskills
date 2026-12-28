@@ -1,4 +1,4 @@
-# girzzly
+# girzzly-image-prompt
 
 把一张人像照片拆解成 truejpeg 风格的严格长版复刻提示词的 Agent Skill。
 
