@@ -1,0 +1,8 @@
+name: "girzzly"
+title: "girzzly — break down a photo into a strict truejpeg style prompt"
+description: "Write a full strict long form replica prompt when the user asks to 拆解 a photo, 复刻提示词, or follow the truejpeg prompt method, compare generated images against their originals and prompts, and study new truejpeg works without shortening the method."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
